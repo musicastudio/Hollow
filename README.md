@@ -99,6 +99,10 @@ Copy `plugins/fsvr` to `plugins/<name>`, change `plugin.cpp` (`pluginInfo()` and
 
 Verified on Windows: every format builds for x64 and 32-bit; clap-validator passes with 0 failures, the Steinberg VST3 validator passes 47 of 47, scratch hosts load and drive the VST2 (both bitnesses) and the DXi filter; scripted tests cover the editor window's input, text entry, menus, scrolling, conditions, MIDI from the GUI and from the host, MIDI learn, automation, scaling, live reload and state. Not yet built on macOS: the CMake and code for the Mac bundles, the AU and the Cocoa view are written but have not been compiled (`.github/workflows/build.yml` builds them on a macOS runner once the repository is on GitHub).
 
+## AI use disclosure
+
+Hollow was built using [Claude Code](https://claude.com/claude-code) with Claude Opus 5.5.
+
 ## Licence
 
 GPLv3, the same as FSVR ([LICENSE](LICENSE)). The vendored DirectShow BaseClasses (MIT) and stb (MIT or public domain) keep their own notices in `framework/third_party`.
